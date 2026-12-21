@@ -49,7 +49,7 @@ the homelab currently hosts several self-hosted applications covering:
 
 ## documentation
 
-this repository is organized into the following sections:
+this repo is organized into the following sections:
 
 | directory | description |
 |---|---|
